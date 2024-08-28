@@ -8,7 +8,6 @@
   * [Commision Rules](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/Commision-rules)
   * [LOG Settings](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/Log-Settings)
   * [Product Configuration](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/Product-Configuration)
-  * [Manual Import](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/Manual-Import)
   * [Customization](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/Customization)
   * [Orders Summary](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/Orders-Summary)
   * [Setup SAN prices](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/Setup-SAN-prices)
