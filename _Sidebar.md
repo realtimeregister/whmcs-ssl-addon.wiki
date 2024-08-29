@@ -12,7 +12,7 @@
   * [Orders Summary](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/Orders-Summary)
   * [Setup SAN prices](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/Setup-SAN-prices)
   * [Currency conversion](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/Currency-conversion)
-  * [cPanel-AutoSSL](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/cPanel-AutoSSL)
+  * [AutoSSL](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/AutoSSL)
 
 * Products
   * [SSL Certificates](https://github.com/realtimeregister/whmcs-ssl-addon/wiki/SSL-Certificates)
