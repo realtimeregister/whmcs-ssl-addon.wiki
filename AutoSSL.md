@@ -19,11 +19,8 @@ This module facilitates the ordering, configuration, and automatic installation 
    - Full documentation can be found [here](https://github.com/realtimeregister/whmcs-ssl-addon/wiki).
 
 4. **Cron Configuration:**
-   - Add the following cron job to your crontab for automatic certificate installation. This cron should run once a day:
-   
-   ```bash
-   0 0 * * * php -q /var/www/whmcs/modules/addons/realtimeregister_ssl/cron/installCertificates.php
-   ```
+   - Add the cron job in the admin concerning automatic certificate installation. This cron should run once a day.
+  
 
 5. **Check Required Options:**
    - Ensure the necessary options are configured for the plugin to function correctly:
