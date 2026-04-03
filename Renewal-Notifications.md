@@ -1,6 +1,6 @@
 The SSL Addon provides multiple options for controlling the renewal process. By default, the addon sends expiration notifications starting 30 days before the SSL expiration date. You can, however, customize this period to fit your needs.
 
-![SSL Renewal Settings](https://realtimeregister.com/media/filer_public/4d/ad/4dada972-f402-4eae-b90d-bfd5b817cb82/whmcs-renew.png "SSL Renewal settings")
+![SSL Renewal Settings](https://github.com/user-attachments/assets/b1336f99-6e3b-4784-8878-6e4b74f69eea "SSL Renewal settings")
 
 ### Renewal Options:
 - **Visible "Renew" Button in Client Area**: Toggle the renewal button for end customers in the Client Area. This allows them to manually renew their SSL certificate.
