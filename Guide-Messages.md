@@ -9,8 +9,9 @@ You can include instructions for validating the SSL certificate. This message wi
 ## Admin Area
 To add your guide messages, navigate to the Product Configuration page, locate the product, and insert your instructions.
 
-![Product Configuration](https://realtimeregister.com/media/filer_public/d0/0d/d00dfe39-ba87-4e72-921b-9f842e578df4/product_configuration.png)
+![Product Configuration](https://github.com/user-attachments/assets/3be85e40-f3e0-4444-8853-131481fc7a3f)
 
 ## Client Area
 
-![Client Area Guide](https://realtimeregister.com/media/filer_public/89/23/8923ecc9-0eb7-4564-94ed-535988eb3972/product_configuration2.png)
+![Client Area Guide](https://github.com/user-attachments/assets/f8b1a952-ba5f-4f6c-a88d-8c5a29c74931)
+
