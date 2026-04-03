@@ -25,6 +25,7 @@ To keep statistics up to date, you need to configure the Cron task for the SSL O
 
 Once this is completed, the Realtime Register Orders Summary should be visible in the Client Area:
 
-![Orders summary](https://realtimeregister.com/media/filer_public/25/20/2520ee35-b96c-4888-9f83-14a45dbcf151/whmcs_dash_02.png "Orders summary")
+![Orders summary](https://github.com/user-attachments/assets/f052d4af-a22e-4f49-bcaa-5794f9474a8a "Orders summary")
+
 
 
