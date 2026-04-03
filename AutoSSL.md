@@ -36,7 +36,7 @@ This module facilitates the ordering, configuration, and automatic installation 
 
    - The **Logs** tab shows logs related to certificate validation and installation in cPanel.
 
-   ![Logs Tab](/admin_logs_ssl)
+   ![Logs Tab]
 
 ## Flow
 
