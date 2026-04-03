@@ -71,7 +71,8 @@ Your customers can now purchase SAN SSL certificates with additional SAN items.
 
 Customers can add more SAN items to an already issued and active SSL certificate through the **Upgrade** option. Note that additional SAN items can only be purchased while the SSL certificate is still active.
 
-![Upgrade SAN] (https://github.com/user-attachments/assets/80f1d594-6ab7-46c7-8737-8a07387003e9g "Buy more SAN")
+![Upgrade SAN](https://github.com/user-attachments/assets/fb6299c4-b9d7-4a7f-936f-f0341dff5cac "Buy more SAN")
+
 
 1. Click **"Upgrade/Downgrade Options"**.
 2. Select the desired number of additional SAN items.
