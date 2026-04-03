@@ -17,7 +17,7 @@ To ensure the current SSL order status is loaded, set up the following cron job 
 
 Below is an example of the `clientareahome.tpl` file with the integration code correctly placed:
 
-![Orders summary](https://realtimeregister.com/media/filer_public/40/97/40975b1e-1211-4cb3-95fe-4a4b0d690ba1/whmcs_dash_01.png "Orders summary")
+![Orders summary](https://github.com/user-attachments/assets/a6641fae-e9bd-43be-a154-255e88ad3204 "Orders summary")
 
 ### Cron Job Configuration:
 To keep statistics up to date, you need to configure the Cron task for the SSL Orders Summary. Follow these steps:
@@ -26,3 +26,5 @@ To keep statistics up to date, you need to configure the Cron task for the SSL O
 Once this is completed, the Realtime Register Orders Summary should be visible in the Client Area:
 
 ![Orders summary](https://realtimeregister.com/media/filer_public/25/20/2520ee35-b96c-4888-9f83-14a45dbcf151/whmcs_dash_02.png "Orders summary")
+
+
