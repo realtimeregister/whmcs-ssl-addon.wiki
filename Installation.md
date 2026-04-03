@@ -6,6 +6,7 @@
 ![alt text](https://realtimeregister.com/media/filer_public/5b/e1/5be1f0a9-067f-45bf-bb94-6ce94bc586d2/whmcs_installation_01.png "WHMCS SSL Addon Installation")
 6. Once the activation process is completed, configure the access rights for the addon and click on ‘Save Changes’.
 
-![alt text](https://realtimeregister.com/media/filer_public/da/92/da926b00-e90c-4df7-8ec6-b79498a48c10/whmcs_installation_02.png "WHMCS SSL Addon Installation 2")
+![alt text](https://github.com/user-attachments/assets/5a5a258c-7763-49f9-bf59-c35730a48278 "WHMCS SSL Addon Installation 2")
 7. If everything has been configured correctly, the addon should be now accessible
 from the ‘Addons’ tab.
+
