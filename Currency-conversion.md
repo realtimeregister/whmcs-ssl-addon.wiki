@@ -4,4 +4,4 @@ This feature is helpful for users who need to automatically convert all prices w
 
 If your WHMCS and Realtime Register accounts use the same currency, you can leave this field blank.
 
-![Currency Conversion Example](<img width="887" height="276" alt="image" src="https://github.com/user-attachments/assets/ecff1fff-bd9d-4e2e-8423-2c0ed1468390" />)
+![Currency Conversion Example](<img width="887" height="276" alt="image" src="https://github.com/user-attachments/assets/55019d1a-a2b3-42d9-85c1-b9c64e48c678" />)
