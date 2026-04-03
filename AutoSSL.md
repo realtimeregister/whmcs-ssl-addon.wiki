@@ -61,12 +61,12 @@ This module facilitates the ordering, configuration, and automatic installation 
 4. **Select Domain:**
    - In the configuration tab, select the appropriate domain from cPanel. If no cPanel service exists, this step will be skipped.
 
- ![Domain Selection](/) 
+ ![Domain Selection]
 
 5. **CSR and Data Submission:**
    - Complete the required data fields and click **"Continue"**.
 
-  ![Data Submission](/)
+  ![Data Submission]
 
    - If using the **Custom Domain** option, you can generate a CSR with any domain, but note that automatic validation and installation won't function correctly.
 
