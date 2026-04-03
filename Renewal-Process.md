@@ -5,11 +5,12 @@ The renewal process offers various options and settings. Below is a description 
 ### Visible "Renew" Button in Client Area
 The "Renew" button will be visible in the Client Area for both "One-time" and "Recurring" orders, starting 30 days before the SSL expiration date.
 
-![Renew Button](https://realtimeregister.com/media/filer_public/37/5d/375d30a1-42d3-417d-801b-0bb62234b299/whmcs-renew2.png "Renew Button")
+![Renew Button](https://github.com/user-attachments/assets/65d11d49-2d81-4689-98bf-9a5ffbd30330 "Renew Button")
+
 
 ## SSL Renewal Settings (Admin)
 
-![Renew Settings Admin](https://realtimeregister.com/media/filer_public/da/c9/dac9f4a5-da17-480a-930e-1d570e65bad2/admin-renewal-settings.png "Renew Settings Admin")
+![Renew Settings Admin](https://github.com/user-attachments/assets/15aaefb4-dc6b-4b1b-9a6e-fe19410bbe19 "Renew Settings Admin")
 
 ### Automatic Processing of Renewal Orders
 
