@@ -25,13 +25,14 @@ This module facilitates the ordering, configuration, and automatic installation 
 5. **Check Required Options:**
    - Ensure the necessary options are configured for the plugin to function correctly:
 
-   ![Configuration Example](https://realtimeregister.com/media/filer_public/d5/69/d56933e3-762a-449a-b82f-bfa298fbdee5/whmcs-csr.png)
+   ![Configuration Example](https://github.com/user-attachments/assets/073c5f0b-abbf-4416-8b42-a3d4c9b851f6)
+
 
 6. **Orders and Logs:**
    - Two new tabs, **Orders** and **Logs**, have been added to the module.
    - In the **Orders** tab, you can view all SSL orders placed since the installation of the current version of the module.
 
-   ![Orders Tab](https://realtimeregister.com/media/filer_public/67/48/67480383-06b4-4351-8bed-2c5c8c266bc0/whmcs_admin_orders.png)
+   ![Orders Tab](https://github.com/user-attachments/assets/cfbb7ce8-dce8-4e6f-b007-963080f2dfb9)
 
    - The **Logs** tab shows logs related to certificate validation and installation in cPanel.
 
@@ -43,18 +44,19 @@ This module facilitates the ordering, configuration, and automatic installation 
    - Log in as a client to WHMCS.
    - Verify that the client account has active cPanel services.
 
-![Client Account Services](https://realtimeregister.com/media/filer_public/14/33/14336e0e-7d94-46b0-98c6-73a912447322/client_login.png)
+![Client Account Services](https://github.com/user-attachments/assets/d8270234-bb0b-4a90-a4da-4688e52e32d5)
 
 2. **SSL Certificate Order:**
    - Proceed to order an SSL certificate.
 
-   ![Order SSL Certificate](https://realtimeregister.com/media/filer_public/e5/6e/e56e9707-c98f-47bc-93ed-ebb223d8a7d4/whmcs-ssl-new.png)
+   ![Order SSL Certificate](https://github.com/user-attachments/assets/0ce3ab53-ed4d-4130-968f-bfb1aa12b2df)
+
 
 3. **SSL Configuration:**
    - After the order and payment, proceed to configure the certificate.
 
-   ![Configure Certificate](https://realtimeregister.com/media/filer_public/e7/78/e7780cdf-4192-4e8c-9623-0b2df96b7db3/configure_certificate.png)
-   ![Configure Domain](https://realtimeregister.com/media/filer_public/44/76/4476d522-9b7d-4b3e-b893-dc98e68b89ab/whmcs-ssl-new2.png)
+   ![Configure Certificate](https://github.com/user-attachments/assets/d0d74b1d-8f5c-4c3c-86e8-2a181c0164db)
+   ![Configure Domain](https://github.com/user-attachments/assets/76ce22bc-8494-4ab3-8c64-66a13737c96c)
 
 4. **Select Domain:**
    - In the configuration tab, select the appropriate domain from cPanel. If no cPanel service exists, this step will be skipped.
@@ -71,24 +73,26 @@ This module facilitates the ordering, configuration, and automatic installation 
 6. **Verification Method:**
    - Choose your verification method and click **"Continue"**.
 
-   ![Verification Method](https://realtimeregister.com/media/filer_public/73/a5/73a5d1d3-e61d-4c6d-b541-f593909b898a/whmcs-ssl-new5.png)
+   ![Verification Method](https://github.com/user-attachments/assets/da33c7da-9065-4b1c-80f7-5265d2bca3fc)
 
    - For automatic validation to work, select **HTTP**, **HTTPS**, or **DNS**. Manual validation will be required if you select **EMAIL**.
 
 7. **Completion:**
    - Upon successful configuration, a success message will appear.
 
-   ![Success Message](https://realtimeregister.com/media/filer_public/77/66/7766df82-91e9-40f2-95af-05076cbee853/succes_message.png)
+   ![Success Message](https://github.com/user-attachments/assets/aeb87d69-d04e-4507-9638-dcb05794384f)
+
 
    - If the certificate isn't validated immediately, wait a few minutes and click the **Revalidate** button.
 
-   ![Revalidate Option](https://realtimeregister.com/media/filer_public/37/5d/375d30a1-42d3-417d-801b-0bb62234b299/whmcs-renew2.png)
+   ![Revalidate Option](https://github.com/user-attachments/assets/38fac897-1350-4595-a3ec-97b75e592ab2)
 
 8. **Certificate Installation:**
    - Wait for the cron job to install the certificate in cPanel. 
    - Alternatively, you can use the **Install Certificate** button if the certificate status is **Active**.
 
-   ![Install Certificate](https://realtimeregister.com/media/filer_public/37/5d/375d30a1-42d3-417d-801b-0bb62234b299/whmcs-renew2.png)
+   ![Install Certificate](https://github.com/user-attachments/assets/9eee2357-5c44-4bce-9116-45a1148d9a09)
+
 
 9. **Admin Panel Operations:**
    - You can manage all certificate operations via the **Orders** and **Logs** tabs in the admin panel.
