@@ -27,17 +27,17 @@ To display a custom icon for product details on the Client Area product details 
 
 5. The file should resemble the example below:
 
-   ![Custom Icon Example](https://realtimeregister.com/media/filer_public/c9/ac/c9acda41-75ee-4cd8-a6af-c6c163f2d1f6/whmcs_additional_01.png)
+   ![Custom Icon Example](https://github.com/user-attachments/assets/2da6c141-0c05-41f2-b16b-df583b7a34ff)
 
 As a result, a custom icon will be displayed on the product details page:
 
-![Custom Icon Result](https://realtimeregister.com/media/filer_public/d0/6c/d06ca185-fb82-4c4d-9797-f7fccbf421d9/whmcs_additional_02.png)
+![Custom Icon Result](https://github.com/user-attachments/assets/cf8f5145-4176-481a-b69e-25ad0b932357)
 
 ## Custom "Back" Button
 
 To replace the "Back to Client Area" button on the SSL certificate configuration page with a "Back to Service Details" button, follow these steps:
 
-![Custom Back Button Example](https://realtimeregister.com/media/filer_public/78/88/78885b2c-fd5c-4032-a30a-44a63b0587bd/whmcs_additional_03.png)
+![Custom Back Button Example](https://github.com/user-attachments/assets/ff276110-c169-4cef-83ae-65953f104c44)
 
 1. Open the following file:
    ```
@@ -78,3 +78,4 @@ To change the status from "Overdue" to "Payment Pending" for unpaid renewal invo
    ```html
    {if ($status eq "Unpaid" || $status eq "Payment Pending") && $allowchangegateway}
    ```
+
